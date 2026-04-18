@@ -1,0 +1,5 @@
+Source File,Dest File,Processor Type,Content Type,Source File Size,Dest File Size,Build Seconds
+"C:/Users/victo/RiderProjects/Final Project/Content/Adobe Express - file.jpg","C:/Users/victo/RiderProjects/Final Project/Content/bin/DesktopGL/Adobe Express - file.xnb","TextureProcessor","Texture2DContent",150106,810085,0.4087525
+"C:/Users/victo/RiderProjects/Final Project/Content/Courier New.spritefont","C:/Users/victo/RiderProjects/Final Project/Content/bin/DesktopGL/Courier New.xnb","FontDescriptionProcessor","SpriteFontContent",2255,21530,0.4856592
+"C:/Users/victo/RiderProjects/Final Project/Content/team_1ball.png.f7a4f30e7e4a09bd0ecb3135a3fcfc4f.png","C:/Users/victo/RiderProjects/Final Project/Content/bin/DesktopGL/team_1ball.png.f7a4f30e7e4a09bd0ecb3135a3fcfc4f.xnb","TextureProcessor","Texture2DContent",991915,25920085,1.275928
+"C:/Users/victo/RiderProjects/Final Project/Content/wood-texture-close.jpg","C:/Users/victo/RiderProjects/Final Project/Content/bin/DesktopGL/wood-texture-close.xnb","TextureProcessor","Texture2DContent",11390349,48212053,3.2880085
